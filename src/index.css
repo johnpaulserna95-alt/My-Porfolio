@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Manrope:wght@200;300;400;500;600;700&display=swap');
+
+@theme {
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-body: "Manrope", sans-serif;
+
+  --color-background: #fafaf5;
+  --color-primary: #454545;
+  --color-secondary: #046b5e;
+  --color-tertiary: #004f45;
+  --color-on-surface: #1a1c19;
+  --color-on-surface-variant: #3e4946;
+  --color-surface-container-low: #f4f4ef;
+  --color-outline-variant: #bec9c5;
+  --color-surface-container-highest: #e3e3de;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-body antialiased selection:bg-secondary/20 selection:text-secondary;
+  }
+}
+
+@layer utilities {
+  .glass-nav {
+    background: rgba(250, 250, 245, 0.85);
+    backdrop-filter: blur(24px);
+  }
+}
